@@ -1,0 +1,15 @@
+name: verify
+on: workflow_dispatch
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: install xray
+        run: |
+          curl -sL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          unzip -o -q /tmp/xray.zip -d /tmp/xray
+      - name: verify countries
+        env:
+          FEED_URL: ${{ secrets.FEED_URL }}
+        run: python3 scripts/verify_countries.py --feed-url "$FEED_URL" --xray /tmp/xray/xray
