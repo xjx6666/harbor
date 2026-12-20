@@ -260,6 +260,7 @@ proxy-providers:
 proxy-groups:
   - name: HOME-JP
     type: fallback
+    empty-fallback: REJECT
     use:
       - jp
     url: "http://www.gstatic.com/generate_204"
@@ -267,6 +268,7 @@ proxy-groups:
     lazy: false
   - name: HOME-KR
     type: fallback
+    empty-fallback: REJECT
     use:
       - kr
     url: "http://www.gstatic.com/generate_204"
@@ -274,6 +276,7 @@ proxy-groups:
     lazy: false
   - name: HOME-US
     type: fallback
+    empty-fallback: REJECT
     use:
       - us
     url: "http://www.gstatic.com/generate_204"
@@ -281,6 +284,7 @@ proxy-groups:
     lazy: false
   - name: HOME-CA
     type: fallback
+    empty-fallback: REJECT
     use:
       - ca
     url: "http://www.gstatic.com/generate_204"
@@ -288,6 +292,7 @@ proxy-groups:
     lazy: false
   - name: HOME-VN
     type: fallback
+    empty-fallback: REJECT
     use:
       - vn
     url: "http://www.gstatic.com/generate_204"
@@ -295,6 +300,7 @@ proxy-groups:
     lazy: false
   - name: HOME-TH
     type: fallback
+    empty-fallback: REJECT
     use:
       - th
     url: "http://www.gstatic.com/generate_204"
@@ -302,6 +308,7 @@ proxy-groups:
     lazy: false
   - name: HOME-MX
     type: fallback
+    empty-fallback: REJECT
     use:
       - mx
     url: "http://www.gstatic.com/generate_204"
@@ -309,6 +316,7 @@ proxy-groups:
     lazy: false
   - name: HOME-AR
     type: fallback
+    empty-fallback: REJECT
     use:
       - ar
     url: "http://www.gstatic.com/generate_204"
@@ -316,6 +324,7 @@ proxy-groups:
     lazy: false
   - name: HOME-AE
     type: fallback
+    empty-fallback: REJECT
     use:
       - ae
     url: "http://www.gstatic.com/generate_204"
@@ -323,6 +332,7 @@ proxy-groups:
     lazy: false
   - name: HOME-EC
     type: fallback
+    empty-fallback: REJECT
     use:
       - ec
     url: "http://www.gstatic.com/generate_204"
@@ -330,6 +340,7 @@ proxy-groups:
     lazy: false
   - name: HOME-HU
     type: fallback
+    empty-fallback: REJECT
     use:
       - hu
     url: "http://www.gstatic.com/generate_204"
@@ -337,6 +348,7 @@ proxy-groups:
     lazy: false
   - name: HOME-UA
     type: fallback
+    empty-fallback: REJECT
     use:
       - ua
     url: "http://www.gstatic.com/generate_204"
@@ -344,6 +356,7 @@ proxy-groups:
     lazy: false
   - name: HOME-RU
     type: fallback
+    empty-fallback: REJECT
     use:
       - ru
     url: "http://www.gstatic.com/generate_204"
